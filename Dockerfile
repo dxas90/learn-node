@@ -42,7 +42,7 @@ RUN npm ci --omit=dev && \
            /opt/yarn-* /usr/local/bin/yarn /usr/local/bin/yarnpkg
 
 # Production runtime stage (no npm, no corepack, no yarn)
-FROM alpine:3.24 AS production
+FROM alpine:3.25 AS production
 
 ENV NODE_ENV=production
 ENV PORT=3000
